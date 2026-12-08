@@ -1,198 +1,1133 @@
 let quizData = [
   /*{
-    image: `${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: ,
-    question: 'What tree does this belong to?',
     commonName: '',
-    similarTrees: [],
+    acceptableNames: [],
+    similarTrees: ['',''],
     latinName: '',
-  },*/
-  {
-    image: `Boxelder/Boxelder${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
-    commonName: 'Boxelder',
-    similarTrees: ['Poison Ivy','American Elderberry','Green Ash'],
+    rootWords: '',
+    rootTranslation: '',
+    latinNameTranslation: '',
+    week: 0,
+  }*/
+  /*Box Elder*/{
+    commonName: 'Box Elder',
+    acceptableNames: [],
+    similarTrees: ['Green Ash','White Ash','Silver Maple'],
     latinName: 'Aceraceae Acer negundo',
+    rootWords: 'ācer-āceae ācer negundo',
+    rootTranslation: 'maple-family maple chaste-tree',
+    latinNameTranslation: 'maple with chaste-tree-like leaves',
+    week: 2,
   },
-  {
-    image: `JapaneseMaple/JapaneseMaple${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Japanese Maple*/{
     commonName: 'Japanese Maple',
-    similarTrees: ['Silver Maple','Red Maple'],
-    latinName: 'Aceraceae Acer Palmatum',
+    acceptableNames: [],
+    similarTrees: ['Red Maple','Sugar Maple','Silver Maple'],
+    latinName: 'Aceraceae Acer palmatum',
+    rootWords: 'ācer-āceae ācer palmātus',
+    rootTranslation: 'maple-family maple hand-shaped',
+    latinNameTranslation: 'hand-shaped maple',
+    week: 11,
   },
-  {
-    image: `StripedMaple/StripedMaple${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Striped Maple*/{
     commonName: 'Striped Maple',
-    similarTrees: ['Red Maple','Mapleleaf Viburnum'],
+    acceptableNames: [],
+    similarTrees: ['Red Maple','Sugar Maple','Mapleleaf Viburnum'],
     latinName: 'Aceraceae Acer pensylvanicum',
+    rootWords: 'ācer-āceae ācer Pennsylvānicus',
+    rootTranslation: 'maple-family maple Pennsylvania-of',
+    latinNameTranslation: 'maple of Pennsylvania',
+    week: 10,
   },
-  {
-    image: `NorwayMaple/NorwayMaple${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Norway Maple*/{
     commonName: 'Norway Maple',
-    similarTrees: ['American Sycamore','Sugar Maple'],
+    acceptableNames: [],
+    similarTrees: ['Sugar Maple','American Sycamore','Red Maple'],
     latinName: 'Aceraceae Acer platanoides',
+    rootWords: 'ācer-āceae ācer platanoeidḗs',
+    rootTranslation: 'maple-family maple plane-tree-like',
+    latinNameTranslation: 'plane-tree-like maple',
+    week: 2,
   },
-  {
-    image: `RedMaple/RedMaple${Math.floor(Math.random() * 4) + 1}`,
-    imageCount: 4,
-    question: 'What tree does this belong to?',
+  /*Red Maple*/{
     commonName: 'Red Maple',
-    similarTrees: ['Mapleleaf Viburnum','Striped Maple','Sugar Maple'],
+    acceptableNames: [],
+    similarTrees: ['Silver Maple','Sugar Maple','Striped Maple'],
     latinName: 'Aceraceae Acer rubrum',
+    rootWords: 'ācer-āceae ācer rubrum',
+    rootTranslation: 'maple-family maple red',
+    latinNameTranslation: 'red maple',
+    week: 1,
   },
-  {
-    image: `SilverMaple/SilverMaple${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Silver Maple*/{
     commonName: 'Silver Maple',
+    acceptableNames: [],
     similarTrees: ['Red Maple','Japanese Maple'],
     latinName: 'Aceraceae Acer saccharinum',
+    rootWords: 'ācer-āceae ācer sakkharínos',
+    rootTranslation: 'maple-family maple sugary',
+    latinNameTranslation: 'sugary maple',
+    week: 2,
   },
-  {
-    image: `SugarMaple/SugarMaple${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Sugar Maple*/{
     commonName: 'Sugar Maple',
+    acceptableNames: [],
     similarTrees: ['Norway Maple','American Sycamore','Red Maple'],
     latinName: 'Aceraceae Acer saccharum',
+    rootWords: 'ācer-āceae ācer sákkharon',
+    rootTranslation: 'maple-family maple sugar',
+    latinNameTranslation: 'sugar maple',
+    week: 1,
   },
-  {
-    image: `AmericanSycamore/AmericanSycamore${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
-    commonName: 'American Sycamore',
-    similarTrees: ['Norway Maple','Sugar Maple'],
-    latinName: 'Platanaceae Platanus occidentalis',
+  /*Shining Sumac*/{
+    commonName: 'Shining Sumac',
+    acceptableNames: [],
+    similarTrees: ['Staghorn Sumac','Tree-of-Heaven','Black Walnut'],
+    latinName: 'Anacardiaceae Rhus copallinum',
+    rootWords: 'aná-kardía-āceae rhûs copal-īnum',
+    rootTranslation: 'like-heart-family sumac resin-like',
+    latinNameTranslation: 'resin-like sumac',
+    week: 9,
   },
-  {
-    image: `MapleleafViburnum/MapleleafViburnum${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Staghorn Sumac*/{
+    commonName: 'Staghorn Sumac',
+    acceptableNames: [],
+    similarTrees: ['Shining Sumac','Tree-of-Heaven','Black Walnut'],
+    latinName: 'Anacardiaceae Rhus typhina',
+    rootWords: 'aná-kardía-āceae rhûs týphē-īna',
+    rootTranslation: 'like-heart-family sumac cattail-like',
+    latinNameTranslation: 'cattail-like sumac',
+    week: 9,
+  },
+  /*Poison-Ivy*/{
+    commonName: 'Poison-Ivy',
+    acceptableNames: [],
+    similarTrees: ['Box Elder','Virginia Creeper','Bittersweet'],
+    latinName: 'Anacardiaceae Toxicodendron radicans',
+    rootWords: 'aná-kardía-āceae toxikón déndron rādīcāns',
+    rootTranslation: 'like-heart-family poison tree rooting',
+    latinNameTranslation: 'poison tree that roots as it climbs',
+    week: 1,
+  },
+  /*Pawpaw*/{
+    commonName: 'Pawpaw',
+    acceptableNames: [],
+    similarTrees: ['Cucumber Tree','Southern Magnolia','Sassafras'],
+    latinName: 'Annonaceae Asimina triloba',
+    rootWords: 'annōna-āceae asimina tri-lobos',
+    rootTranslation: 'yearly-harvest-family pawpaw three-lobed',
+    latinNameTranslation: 'three-lobed pawpaw',
+    week: 2,
+  },
+  /*American Holly*/{
+    commonName: 'American Holly',
+    acceptableNames: [],
+    similarTrees: ['Southern Magnolia','Mountain Laurel','Great Rhododendron'],
+    latinName: 'Aquifoliaceae Ilex opaca',
+    rootWords: 'acus-folium-āceae īlex opācus',
+    rootTranslation: 'needle-leaf-family holm-oak shaded',
+    latinNameTranslation: 'shaded holly',
+    week: 11,
+  },
+  /*Hazel Alder*/{
+    commonName: 'Hazel Alder',
+    acceptableNames: [],
+    similarTrees: ['Silky Dogwood','Hornbeam','Eastern Hophornbeam'],
+    latinName: 'Betulaceae Alnus serrulata',
+    rootWords: 'betula-āceae alnus serrulātus',
+    rootTranslation: 'birch-family alder finely-saw-toothed',
+    latinNameTranslation: 'finely saw-toothed alder',
+    week: 8,
+  },
+  /*Yellow Birch*/{
+    commonName: 'Yellow Birch',
+    acceptableNames: [],
+    similarTrees: ['Sweet Birch','River Birch','Hornbeam'],
+    latinName: 'Betulaceae Betula alleghaniensis',
+    rootWords: 'betula-āceae betula Alleghany-ēnsis',
+    rootTranslation: 'birch-family birch Allegheny-from',
+    latinNameTranslation: 'birch from the Alleghenies',
+    week: 9,
+  },
+  /*Sweet Birch*/{
+    commonName: 'Sweet Birch',
+    acceptableNames: [],
+    similarTrees: ['Yellow Birch','River Birch','Paper Birch'],
+    latinName: 'Betulaceae Betula lenta',
+    rootWords: 'betula-āceae betula lentus',
+    rootTranslation: 'birch-family birch flexible',
+    latinNameTranslation: 'flexible birch',
+    week: 3,
+  },
+  /*River Birch*/{
+    commonName: 'River Birch',
+    acceptableNames: [],
+    similarTrees: ['Sweet Birch','Gray Birch','Paper Birch'],
+    latinName: 'Betulaceae Betula nigra',
+    rootWords: 'betula-āceae betula nigra',
+    rootTranslation: 'birch-family birch black',
+    latinNameTranslation: 'black birch',
+    week: 3,
+  },
+  /*Paper Birch*/{
+    commonName: 'Paper Birch',
+    acceptableNames: [],
+    similarTrees: ['Gray Birch','River Birch','Yellow Birch'],
+    latinName: 'Betulaceae Betula papyrifera',
+    rootWords: 'betula-āceae betula pāpȳrus-fer',
+    rootTranslation: 'birch-family birch paper-bearing',
+    latinNameTranslation: 'paper-bearing birch',
+    week: 5,
+  },
+  /*Gray Birch*/{
+    commonName: 'Gray Birch',
+    acceptableNames: [],
+    similarTrees: ['Paper Birch','River Birch','Sweet Birch'],
+    latinName: 'Betulaceae Betula populifolia',
+    rootWords: 'betula-āceae betula populus-folium',
+    rootTranslation: 'birch-family birch poplar-leaf',
+    latinNameTranslation: 'poplar-leaved birch',
+    week: 5,
+  },
+  /*Hornbeam*/{
+    commonName: 'Hornbeam',
+    acceptableNames: [],
+    similarTrees: ['Eastern Hophornbeam','American Elm','Hazel Alder'],
+    latinName: 'Betulaceae Carpinus caroliniana',
+    rootWords: 'betula-āceae carpinus Carolīna-ēnsis',
+    rootTranslation: 'birch-family hornbeam Carolina-of',
+    latinNameTranslation: 'hornbeam of Carolina',
+    week: 5,
+  },
+  /*Eastern Hophornbeam*/{
+    commonName: 'Eastern Hophornbeam',
+    acceptableNames: [],
+    similarTrees: ['Hornbeam','American Elm','Sweet Birch'],
+    latinName: 'Betulaceae Ostrya virginiana',
+    rootWords: 'betula-āceae óstrya Virginia-ēna',
+    rootTranslation: 'birch-family bone-tree Virginia-of',
+    latinNameTranslation: 'bone-hard tree of Virginia',
+    week: 4,
+  },
+  /*Northern Catalpa*/{
+    commonName: 'Northern Catalpa',
+    acceptableNames: [],
+    similarTrees: ['Royal Paulownia','American Basswood','Eastern Redbud'],
+    latinName: 'Bignoniaceae Catalpa speciosa',
+    rootWords: 'Bignon-iāceae catalpa speciōsus',
+    rootTranslation: 'Bignon-family catalpa showy',
+    latinNameTranslation: 'showy catalpa',
+    week: 5,
+  },
+  /*Japanese Honeysuckle*/{
+    commonName: 'Japanese Honeysuckle',
+    acceptableNames: [],
+    similarTrees: ['Amur Honeysuckle','Privet','Bittersweet'],
+    latinName: 'Caprifoliaceae Lonicera japonica',
+    rootWords: 'caper-folium-āceae Lonicer-a Iapōn-ica',
+    rootTranslation: 'goat-leaf-family Lonitzer-ish Japan-of',
+    latinNameTranslation: 'Lonitzer\'s plant of Japan',
+    week: 13,
+  },
+  /*Amur Honeysuckle*/{
+    commonName: 'Amur Honeysuckle',
+    acceptableNames: [],
+    similarTrees: ['Japanese Honeysuckle','Privet','Autumn-Olive'],
+    latinName: 'Caprifoliaceae Lonicera maackii',
+    rootWords: 'caper-folium-āceae Lonicer-a Maack-ii',
+    rootTranslation: 'goat-leaf-family Lonitzer-ish Maack-of',
+    latinNameTranslation: 'Lonitzer\'s plant of Maack',
+    week: 13,
+  },
+  /*American Elderberry*/{
+    commonName: 'American Elderberry',
+    acceptableNames: [],
+    similarTrees: ['Box Elder','Black Walnut','White Ash'],
+    latinName: 'Caprifoliaceae Sambucus nigra',
+    rootWords: 'caper-folium-āceae sambūcus nigra',
+    rootTranslation: 'goat-leaf-family elder black',
+    latinNameTranslation: 'black elder',
+    week: 12,
+  },
+  /*Mapleleaf Viburnum*/{
     commonName: 'Mapleleaf Viburnum',
-    similarTrees: ['Red Maple','Striped Maple'],
+    acceptableNames: [],
+    similarTrees: ['Striped Maple','Red Maple','Blackhaw'],
     latinName: 'Caprifoliaceae Viburnum acerifolium',
+    rootWords: 'caper-folium-āceae vīburnum acer-folium',
+    rootTranslation: 'goat-leaf-family wayfaring-tree maple-leaf',
+    latinNameTranslation: 'maple-leaved viburnum',
+    week: 12,
   },
-  {
-    image: `WhiteOak/WhiteOak${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Blackhaw*/{
+    commonName: 'Blackhaw',
+    acceptableNames: [],
+    similarTrees: ['Mapleleaf Viburnum','Callery Pear','Silky Dogwood'],
+    latinName: 'Caprifoliaceae Viburnum prunifolium',
+    rootWords: 'caper-folium-āceae vīburnum prūnus-folium',
+    rootTranslation: 'goat-leaf-family wayfaring-tree plum-leaf',
+    latinNameTranslation: 'plum-leaved viburnum',
+    week: 4,
+  },
+  /*Bittersweet*/{
+    commonName: 'Bittersweet',
+    acceptableNames: [],
+    similarTrees: ['Common Greenbrier','Poison-Ivy','Virginia Creeper'],
+    latinName: 'Celastraceae Celastrus scandens',
+    rootWords: 'kélastros-āceae kélastros scandēns',
+    rootTranslation: 'late-season-family late-season climbing',
+    latinNameTranslation: 'climbing late-season tree',
+    week: 13,
+  },
+  /*Alternate-Leaf Dogwood*/{
+    commonName: 'Alternate-Leaf Dogwood',
+    acceptableNames: [],
+    similarTrees: ['Silky Dogwood','Flowering Dogwood','Kousa Dogwood'],
+    latinName: 'Cornaceae Cornus alternifolia',
+    rootWords: 'cornus-āceae cornus alternus-folium',
+    rootTranslation: 'horn-family horn alternate-leaf',
+    latinNameTranslation: 'horn-wood with alternate leaves',
+    week: 9,
+  },
+  /*Silky Dogwood*/{
+    commonName: 'Silky Dogwood',
+    acceptableNames: [],
+    similarTrees: ['Alternate-Leaf Dogwood','Flowering Dogwood','Kousa Dogwood'],
+    latinName: 'Cornaceae Cornus amomum',
+    rootWords: 'cornus-āceae cornus ámōmon',
+    rootTranslation: 'horn-family horn spice-plant',
+    latinNameTranslation: 'horn-wood spice-plant',
+    week: 8,
+  },
+  /*Flowering Dogwood*/{
+    commonName: 'Flowering Dogwood',
+    acceptableNames: [],
+    similarTrees: ['Kousa Dogwood','Silky Dogwood','Alternate-Leaf Dogwood'],
+    latinName: 'Cornaceae Cornus florida',
+    rootWords: 'cornus-āceae cornus flōridus',
+    rootTranslation: 'horn-family horn flowering',
+    latinNameTranslation: 'flowering horn-wood',
+    week: 1,
+  },
+  /*Kousa Dogwood*/{
+    commonName: 'Kousa Dogwood',
+    acceptableNames: [],
+    similarTrees: ['Flowering Dogwood','Silky Dogwood','Alternate-Leaf Dogwood'],
+    latinName: 'Cornaceae Cornus kousa',
+    rootWords: 'cornus-āceae cornus kōsa',
+    rootTranslation: 'horn-family horn kousa',
+    latinNameTranslation: 'kousa horn-wood',
+    week: 6,
+  },
+  /*Blackgum*/{
+    commonName: 'Blackgum',
+    acceptableNames: [],
+    similarTrees: ['Common Persimmon','Flowering Dogwood','Sourwood'],
+    latinName: 'Cornaceae Nyssa sylvatica',
+    rootWords: 'cornus-āceae Nýssa silvāticus',
+    rootTranslation: 'horn-family water-nymph of-the-woods',
+    latinNameTranslation: 'woodland water-nymph tree',
+    week: 2,
+  },
+  /*Common Persimmon*/{
+    commonName: 'Common Persimmon',
+    acceptableNames: [],
+    similarTrees: ['Blackgum','Sourwood','Flowering Dogwood'],
+    latinName: 'Ebenaceae Diospyros virginiana',
+    rootWords: 'ébenos-āceae Diós pyrós Virginia-ēna',
+    rootTranslation: 'ebony-family Zeus\'s wheat Virginia-of',
+    latinNameTranslation: 'Virginia\'s fruit of the gods',
+    week: 5,
+  },
+  /*Autumn-Olive*/{
+    commonName: 'Autumn-Olive',
+    acceptableNames: [],
+    similarTrees: ['Privet','Amur Honeysuckle','Black Willow'],
+    latinName: 'Elaegnaceae Elaeagnus umbellata',
+    rootWords: 'elaía-ágnos-āceae elaía-ágnos umbellātus',
+    rootTranslation: 'olive-chaste tree-family olive-chaste tree umbrella-like',
+    latinNameTranslation: 'umbrella-clustered olive-chaste tree',
+    week: 12,
+  },
+  /*Trailing Arbutus*/{
+    commonName: 'Trailing Arbutus',
+    acceptableNames: [],
+    similarTrees: ['Teaberry','Mountain Laurel','Partrige Berry'],
+    latinName: 'Ericaceae Epigaea repens',
+    rootWords: 'ereíkē-āceae epí-gaîa rēpēns',
+    rootTranslation: 'heather-family upon-earth creeping',
+    latinNameTranslation: 'creeping upon the earth',
+    week: 12,
+  },
+  /*Teaberry*/{
+    commonName: 'Teaberry',
+    acceptableNames: [],
+    similarTrees: ['Trailing Arbutus','Partrige Berry','Mountain Laurel'],
+    latinName: 'Ericaceae Gaultheria procumbens',
+    rootWords: 'ereíkē-āceae Gaulthér-ia prōcumbēns',
+    rootTranslation: 'heather-family Gaultier-plant trailing',
+    latinNameTranslation: 'Gaultier\'s trailing plant',
+    week: 12,
+  },
+  /*Mountain Laurel*/{
+    commonName: 'Mountain Laurel',
+    acceptableNames: [],
+    similarTrees: ['Great Rhododendron','American Holly','Teaberry'],
+    latinName: 'Ericaceae Kalmia latifolia',
+    rootWords: 'ereíkē-āceae Kalm-ia lātus-folium',
+    rootTranslation: 'heather-family Kalm-plant wide-leaf',
+    latinNameTranslation: 'Kalm\'s wide-leaved plant',
+    week: 8,
+  },
+  /*Sourwood*/{
+    commonName: 'Sourwood',
+    acceptableNames: [],
+    similarTrees: ['Common Persimmon','Blackgum','Black Cherry'],
+    latinName: 'Ericaceae Oxydendrum arboreum',
+    rootWords: 'ereíkē-āceae oxý-déndron arboreus',
+    rootTranslation: 'heather-family sour-tree tree-like',
+    latinNameTranslation: 'sour tree-like tree',
+    week: 8,
+  },
+  /*Flame Azalea*/{
+    commonName: 'Flame Azalea',
+    acceptableNames: [],
+    similarTrees: ['Great Rhododendron','Low Bush Blueberry','Mountain Laurel'],
+    latinName: 'Ericaceae Rhododendron calendulaceum',
+    rootWords: 'ereíkē-āceae rhódon-déndron calendula-āceum',
+    rootTranslation: 'heather-family rose-tree marigold-like',
+    latinNameTranslation: 'marigold-colored rose-tree',
+    week: 8,
+  },
+  /*Great Rhododendron*/{
+    commonName: 'Great Rhododendron',
+    acceptableNames: [],
+    similarTrees: ['Mountain Laurel','Flame Azalea','Southern Magnolia'],
+    latinName: 'Ericaceae Rhododendron maximum',
+    rootWords: 'ereíkē-āceae rhódon-déndron maximum',
+    rootTranslation: 'heather-family rose-tree greatest',
+    latinNameTranslation: 'greatest rose-tree',
+    week: 6,
+  },
+  /*Low Bush Blueberry*/{
+    commonName: 'Low Bush Blueberry',
+    acceptableNames: [],
+    similarTrees: ['Flame Azalea','Teaberry','Partrige Berry'],
+    latinName: 'Ericaceae Vaccinium pallidum',
+    rootWords: 'ereíkē-āceae vaccīnium pallidus',
+    rootTranslation: 'heather-family blueberry pale',
+    latinNameTranslation: 'pale blueberry',
+    week: 8,
+  },
+  /*Eastern Redbud*/{
+    commonName: 'Eastern Redbud',
+    acceptableNames: [],
+    similarTrees: ['Northern Catalpa','Royal Paulownia','American Basswood'],
+    latinName: 'Fabaceae Cercis canadensis',
+    rootWords: 'faba-āceae kerkís Canada-ēnsis',
+    rootTranslation: 'bean-family weaver\'s-shuttle Canada-from',
+    latinNameTranslation: 'shuttle-podded tree of Canada',
+    week: 3,
+  },
+  /*Honeylocust*/{
+    commonName: 'Honeylocust',
+    acceptableNames: [],
+    similarTrees: ['Kentucky Coffeetree','Black Locust','Tree-of-Heaven'],
+    latinName: 'Fabaceae Gleditsia triacanthos',
+    rootWords: 'faba-āceae Gleditsch-ia tri-ákanthos',
+    rootTranslation: 'bean-family Gleditsch-plant three-thorned',
+    latinNameTranslation: 'Gleditsch\'s three-thorned tree',
+    week: 3,
+  },
+  /*Kentucky Coffeetree*/{
+    commonName: 'Kentucky Coffeetree',
+    acceptableNames: [],
+    similarTrees: ['Honeylocust','Black Locust','Tree-of-Heaven'],
+    latinName: 'Fabaceae Gymnocladus dioicus',
+    rootWords: 'faba-āceae gymnós-kládos di-oîkos',
+    rootTranslation: 'bean-family naked-branch two-houses',
+    latinNameTranslation: 'naked-branched tree with separate sexes',
+    week: 3,
+  },
+  /*Black Locust*/{
+    commonName: 'Black Locust',
+    acceptableNames: [],
+    similarTrees: ['Honeylocust','Kentucky Coffeetree','Tree-of-Heaven'],
+    latinName: 'Fabaceae Robinia pseudoacacia',
+    rootWords: 'faba-āceae Robin-ia pseudo-akakía',
+    rootTranslation: 'bean-family Robin-plant false-acacia',
+    latinNameTranslation: 'Robin\'s false acacia',
+    week: 4,
+  },
+  /*American Chestnut*/{
+    commonName: 'American Chestnut',
+    acceptableNames: [],
+    similarTrees: ['Chinese Chestnut','Eastern Chinkapin','Chinkapin Oak'],
+    latinName: 'Fagaceae Castanea dentata',
+    rootWords: 'fāgus-āceae kástanon dentātus',
+    rootTranslation: 'beech-family chestnut toothed',
+    latinNameTranslation: 'toothed chestnut',
+    week: 3,
+  },
+  /*Chinese Chestnut*/{
+    commonName: 'Chinese Chestnut',
+    acceptableNames: [],
+    similarTrees: ['American Chestnut','Eastern Chinkapin','Chinkapin Oak'],
+    latinName: 'Fagaceae Castanea mollissima',
+    rootWords: 'fāgus-āceae kástanon mollissima',
+    rootTranslation: 'beech-family chestnut softest',
+    latinNameTranslation: 'softest chestnut',
+    week: 3,
+  },
+  /*Eastern Chinkapin*/{
+    commonName: 'Eastern Chinkapin',
+    acceptableNames: [],
+    similarTrees: ['American Chestnut','Chinese Chestnut','Chinkapin Oak'],
+    latinName: 'Fagaceae Castanea pumila',
+    rootWords: 'fāgus-āceae kástanon pūmila',
+    rootTranslation: 'beech-family chestnut dwarf',
+    latinNameTranslation: 'dwarf chestnut',
+    week: 3,
+  },
+  /*American Beech*/{
+    commonName: 'American Beech',
+    acceptableNames: [],
+    similarTrees: ['European Beech','American Elm','Hornbeam'],
+    latinName: 'Fagaceae Fagus grandifolia',
+    rootWords: 'fāgus-āceae fāgus grandis-folium',
+    rootTranslation: 'beech-family beech large-leaf',
+    latinNameTranslation: 'large-leaved beech',
+    week: 2,
+  },
+  /*European Beech*/{
+    commonName: 'European Beech',
+    acceptableNames: [],
+    similarTrees: ['American Beech','Hornbeam','American Elm'],
+    latinName: 'Fagaceae Fagus sylvatica',
+    rootWords: 'fāgus-āceae fāgus silvāticus',
+    rootTranslation: 'beech-family beech of-the-woods',
+    latinNameTranslation: 'woodland beech',
+    week: 2,
+  },
+  /*White Oak*/{
     commonName: 'White Oak',
-    similarTrees: ['Bur Oak','Chestnut Oak','Chinkapin Oak'],
+    acceptableNames: [],
+    similarTrees: ['Post Oak','Bur Oak','Chestnut Oak'],
     latinName: 'Fagaceae Quercus alba',
+    rootWords: 'fāgus-āceae quercus alba',
+    rootTranslation: 'beech-family oak white',
+    latinNameTranslation: 'white oak',
+    week: 1,
   },
-  {
-    image: `ScarletOak/ScarletOak${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Scarlet Oak*/{
     commonName: 'Scarlet Oak',
+    acceptableNames: [],
     similarTrees: ['Pin Oak','Northern Red Oak','Black Oak'],
     latinName: 'Fagaceae Quercus coccinea',
+    rootWords: 'fāgus-āceae quercus coccineus',
+    rootTranslation: 'beech-family oak scarlet',
+    latinNameTranslation: 'scarlet oak',
+    week: 10,
   },
-  {
-    image: `BearOak/BearOak${Math.floor(Math.random() * 4) + 1}`,
-    imageCount: 4,
-    question: 'What tree does this belong to?',
+  /*Bear Oak*/{
     commonName: 'Bear Oak',
-    similarTrees: ['Black Oak','Northern Red Oak','Scarlet Oak','Pin Oak'],
+    acceptableNames: [],
+    similarTrees: ['Scarlet Oak','Black Oak','Northern Red Oak'],
     latinName: 'Fagaceae Quercus ilicifolia',
+    rootWords: 'fāgus-āceae quercus īlex-folium',
+    rootTranslation: 'beech-family oak holm-oak-leaf',
+    latinNameTranslation: 'holly-leaved oak',
+    week: 8,
   },
-  {
-    image: `ShingleOak/ShingleOak${Math.floor(Math.random() * 4) + 1}`,
-    imageCount: 4,
-    question: 'What tree does this belong to?',
+  /*Shingle Oak*/{
     commonName: 'Shingle Oak',
-    similarTrees: ['Willow Oak','Weeping Willow','Black Willow'],
+    acceptableNames: [],
+    similarTrees: ['Willow Oak','Chinkapin Oak','Chestnut Oak'],
     latinName: 'Fagaceae Quercus imbricaria',
+    rootWords: 'fāgus-āceae quercus imbricārius',
+    rootTranslation: 'beech-family oak overlapping-tile',
+    latinNameTranslation: 'oak with overlapping-tile leaves',
+    week: 3,
   },
-  {
-    image: `BurOak/BurOak${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Bur Oak*/{
     commonName: 'Bur Oak',
-    similarTrees: ['White Oak','Chestnut Oak','Chinkapin Oak'],
+    acceptableNames: [],
+    similarTrees: ['White Oak','Post Oak','Chestnut Oak'],
     latinName: 'Fagaceae Quercus macrocarpa',
+    rootWords: 'fāgus-āceae quercus makrós-karpós',
+    rootTranslation: 'beech-family oak large-fruit',
+    latinNameTranslation: 'large-fruited oak',
+    week: 3,
   },
-  {
-    image: `ChestnutOak/ChestnutOak${Math.floor(Math.random() * 4) + 1}`,
-    imageCount: 4,
-    question: 'What tree does this belong to?',
+  /*Chestnut Oak*/{
     commonName: 'Chestnut Oak',
-    similarTrees: ['American Chestnut','Chinkapin Oak','White Oak','Eastern Chinkapin'],
+    acceptableNames: [],
+    similarTrees: ['Chinkapin Oak','Chinese Chestnut','White Oak'],
     latinName: 'Fagaceae Quercus montana',
+    rootWords: 'fāgus-āceae quercus montānus',
+    rootTranslation: 'beech-family oak of-mountains',
+    latinNameTranslation: 'mountain oak',
+    week: 8,
   },
-  {
-    image: `ChinkapinOak/ChinkapinOak${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Chinkapin Oak*/{
     commonName: 'Chinkapin Oak',
-    similarTrees: ['American Chestnut','Chestnut Oak','White Oak','Eastern Chinkapin'],
+    acceptableNames: [],
+    similarTrees: ['Chestnut Oak','Eastern Chinkapin','Chinese Chestnut'],
     latinName: 'Fagaceae Quercus muehlenbergii',
+    rootWords: 'fāgus-āceae quercus Muhlenberg-ii',
+    rootTranslation: 'beech-family oak Muhlenberg-of',
+    latinNameTranslation: 'Muhlenberg\'s oak',
+    week: 4,
   },
-  {
-    image: `PinOak/PinOak${Math.floor(Math.random() * 4) + 1}`,
-    imageCount: 4,
-    question: 'What tree does this belong to?',
+  /*Pin Oak*/{
     commonName: 'Pin Oak',
+    acceptableNames: [],
     similarTrees: ['Scarlet Oak','Northern Red Oak','Black Oak'],
     latinName: 'Fagaceae Quercus palustris',
+    rootWords: 'fāgus-āceae quercus palūstris',
+    rootTranslation: 'beech-family oak of-marshes',
+    latinNameTranslation: 'marsh oak',
+    week: 3,
   },
-  {
-    image: `WillowOak/WillowOak${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Willow Oak*/{
     commonName: 'Willow Oak',
-    similarTrees: ['Shingle Oak','Weeping Willow','Black Willow'],
+    acceptableNames: [],
+    similarTrees: ['Shingle Oak','Black Willow','Weeping Willow'],
     latinName: 'Fagaceae Quercus phellos',
+    rootWords: 'fāgus-āceae quercus phellós',
+    rootTranslation: 'beech-family oak cork',
+    latinNameTranslation: 'cork oak',
+    week: 3,
   },
-  {
-    image: `NorthernRedOak/NorthernRedOak${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Northern Red Oak*/{
     commonName: 'Northern Red Oak',
-    similarTrees: ['Black Oak','Pin Oak','Scarlet Oak'],
+    acceptableNames: [],
+    similarTrees: ['Black Oak','Scarlet Oak','Pin Oak'],
     latinName: 'Fagaceae Quercus rubra',
+    rootWords: 'fāgus-āceae quercus rubra',
+    rootTranslation: 'beech-family oak red',
+    latinNameTranslation: 'red oak',
+    week: 4,
   },
-  {
-    image: `PostOak/PostOak${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Post Oak*/{
     commonName: 'Post Oak',
-    similarTrees: ['White Oak','Bur Oak'],
+    acceptableNames: [],
+    similarTrees: ['White Oak','Bur Oak','Black Oak'],
     latinName: 'Fagaceae Quercus stellata',
+    rootWords: 'fāgus-āceae quercus stēllāta',
+    rootTranslation: 'beech-family oak starred',
+    latinNameTranslation: 'star-haired oak',
+    week: 9,
   },
-  {
-    image: `BlackOak/BlackOak${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Black Oak*/{
     commonName: 'Black Oak',
-    similarTrees: ['Northern Red Oak','Pin Oak','Scarlet Oak'],
+    acceptableNames: [],
+    similarTrees: ['Northern Red Oak','Scarlet Oak','Pin Oak'],
     latinName: 'Fagaceae Quercus velutina',
+    rootWords: 'fāgus-āceae quercus vēlūtīna',
+    rootTranslation: 'beech-family oak velvety',
+    latinNameTranslation: 'velvety oak',
+    week: 1,
   },
-  {
-    image: `Ginkgo/Ginkgo${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Ginkgo*/{
     commonName: 'Ginkgo',
-    similarTrees: [],
+    acceptableNames: [],
+    similarTrees: ['Japanese Maple','Eastern Redbud'],
     latinName: 'Ginkgoaceae Ginkgo biloba',
+    rootWords: 'ginkgo-āceae ginkgo bi-lōba',
+    rootTranslation: 'ginkgo-family silver-apricot two-lobed',
+    latinNameTranslation: 'two-lobed silver apricot',
+    week: 6,
   },
-  /*{
-    image: `Sassafras/Sassafras${Math.floor(Math.random() * 3) + 1}`,
-    imageCount: 3,
-    question: 'What tree does this belong to?',
+  /*Witch-Hazel*/{
+    commonName: 'Witch-Hazel',
+    acceptableNames: [],
+    similarTrees: ['American Beech','Hazel Alder','American Elm'],
+    latinName: 'Hamamelidaceae Hamamelis virginiana',
+    rootWords: 'háma-mēlís-āceae háma-mēlís Virginia-ēna',
+    rootTranslation: 'together-fruit-family together-fruit Virginia-of',
+    latinNameTranslation: 'Virginia\'s together-fruiting tree',
+    week: 10,
+  },
+  /*Sweetgum*/{
+    commonName: 'Sweetgum',
+    acceptableNames: [],
+    similarTrees: ['Red Maple','Sugar Maple','American Sycamore'],
+    latinName: 'Hamamelidaceae Liquidambar styraciflua',
+    rootWords: 'háma-mēlís-āceae līquidus ambar stýrax-fluēns',
+    rootTranslation: 'together-fruit-family liquid amber storax-flowing',
+    latinNameTranslation: 'liquid amber flowing with storax',
+    week: 2,
+  },
+  /*Yellow Buckeye*/{
+    commonName: 'Yellow Buckeye',
+    acceptableNames: [],
+    similarTrees: ['Virginia Creeper','Black Walnut','Shagbark Hickory'],
+    latinName: 'Hippocastanaceae Aesculus flava',
+    rootWords: 'híppos-kástanon-āceae aesculus flāvus',
+    rootTranslation: 'horse-chestnut-family mast-oak yellow',
+    latinNameTranslation: 'yellow mast-tree',
+    week: 13,
+  },
+  /*Bitternut Hickory*/{
+    commonName: 'Bitternut Hickory',
+    acceptableNames: [],
+    similarTrees: ['Pignut Hickory','Shagbark Hickory','Mockernut Hickory'],
+    latinName: 'Juglandaceae Carya cordiformis',
+    rootWords: 'iūglāns-āceae káryon cor-fōrmis',
+    rootTranslation: 'walnut-family nut heart-shaped',
+    latinNameTranslation: 'heart-shaped nut',
+    week: 5,
+  },
+  /*Pignut Hickory*/{
+    commonName: 'Pignut Hickory',
+    acceptableNames: [],
+    similarTrees: ['Bitternut Hickory','Shagbark Hickory','Mockernut Hickory'],
+    latinName: 'Juglandaceae Carya glabra',
+    rootWords: 'iūglāns-āceae káryon glabra',
+    rootTranslation: 'walnut-family nut smooth',
+    latinNameTranslation: 'smooth nut',
+    week: 5,
+  },
+  /*Shagbark Hickory*/{
+    commonName: 'Shagbark Hickory',
+    acceptableNames: [],
+    similarTrees: ['Mockernut Hickory','Pignut Hickory','Bitternut Hickory'],
+    latinName: 'Juglandaceae Carya ovata',
+    rootWords: 'iūglāns-āceae káryon ōvāta',
+    rootTranslation: 'walnut-family nut egg-shaped',
+    latinNameTranslation: 'egg-shaped nut',
+    week: 5,
+  },
+  /*Mockernut Hickory*/{
+    commonName: 'Mockernut Hickory',
+    acceptableNames: [],
+    similarTrees: ['Shagbark Hickory','Pignut Hickory','Black Walnut'],
+    latinName: 'Juglandaceae Carya tomentosa',
+    rootWords: 'iūglāns-āceae káryon tōmentōsa',
+    rootTranslation: 'walnut-family nut hairy',
+    latinNameTranslation: 'hairy nut',
+    week: 5,
+  },
+  /*Black Walnut*/{
+    commonName: 'Black Walnut',
+    acceptableNames: [],
+    similarTrees: ['Shagbark Hickory','Tree-of-Heaven','Staghorn Sumac'],
+    latinName: 'Juglandaceae Juglans nigra',
+    rootWords: 'iūglāns-āceae iūglāns nigra',
+    rootTranslation: 'walnut-family Jupiter\'s-acorn black',
+    latinNameTranslation: 'black Jupiter\'s acorn',
+    week: 4,
+  },
+  /*Spicebush*/{
+    commonName: 'Spicebush',
+    acceptableNames: [],
+    similarTrees: ['Sassafras','Pawpaw','Common Persimmon'],
+    latinName: 'Lauraceae Lindera benzoin',
+    rootWords: 'laurus-āceae Lindér-a benzoin',
+    rootTranslation: 'laurel-family Linder-plant incense',
+    latinNameTranslation: 'Linder\'s incense plant',
+    week: 4,
+  },
+  /*Sassafras*/{
     commonName: 'Sassafras',
-    similarTrees: [],
+    acceptableNames: [],
+    similarTrees: ['Red Mullberry','Sweetgum','Spicebush'],
     latinName: 'Lauraceae Sassafras albidum',
-  },*/
+    rootWords: 'laurus-āceae sassafras albidus',
+    rootTranslation: 'laurel-family sassafras whitish',
+    latinNameTranslation: 'whitish sassafras',
+    week: 2,
+  },
+  /*Yellow-Poplar*/{
+    commonName: 'Yellow-Poplar',
+    acceptableNames: [],
+    similarTrees: ['Sweetgum','Sugar Maple','Red Maple'],
+    latinName: 'Magnoliaceae Liriodendron tulipifera',
+    rootWords: 'Magnol-iāceae leírion-déndron tulip-fera',
+    rootTranslation: 'Magnol-family lily-tree tulip-bearing',
+    latinNameTranslation: 'tulip-bearing lily-tree',
+    week: 1,
+  },
+  /*Cucumber Tree*/{
+    commonName: 'Cucumber Tree',
+    acceptableNames: [],
+    similarTrees: ['Southern Magnolia','Pawpaw','Yellow-Poplar'],
+    latinName: 'Magnoliaceae Magnolia acuminata',
+    rootWords: 'Magnol-iāceae Magnol-ia acūmināta',
+    rootTranslation: 'Magnol-family Magnol-plant pointed',
+    latinNameTranslation: 'Magnol\'s pointed-leaved plant',
+    week: 4,
+  },
+  /*Southern Magnolia*/{
+    commonName: 'Southern Magnolia',
+    acceptableNames: [],
+    similarTrees: ['Cucumber Tree','American Holly','Great Rhododendron'],
+    latinName: 'Magnoliaceae Magnolia grandiflora',
+    rootWords: 'Magnol-iāceae Magnol-ia grandi-flōra',
+    rootTranslation: 'Magnol-family Magnol-plant large-flowered',
+    latinNameTranslation: 'Magnol\'s large-flowered plant',
+    week: 6,
+  },
+  /*Red Mullberry*/{
+    commonName: 'Red Mullberry',
+    acceptableNames: [],
+    similarTrees: ['Sassafras','American Basswood','Littleleaf Linden'],
+    latinName: 'Moraceae Morus rubra',
+    rootWords: 'mōrum-āceae mōrus rubra',
+    rootTranslation: 'mulberry-family mulberry red',
+    latinNameTranslation: 'red mulberry',
+    week: 11,
+  },
+  /*Sweetfern*/{
+    commonName: 'Sweetfern',
+    acceptableNames: [],
+    similarTrees: ['Sassafras','Witch-Hazel'],
+    latinName: 'Myricaceae Comptonia peregrina',
+    rootWords: 'myríkē-āceae Compton-ia peregrīna',
+    rootTranslation: 'tamarisk-family Compton-plant wandering',
+    latinNameTranslation: 'Compton\'s wandering plant',
+    week: 10,
+  },
+  /*White Ash*/{
+    commonName: 'White Ash',
+    acceptableNames: [],
+    similarTrees: ['Green Ash','Box Elder','Black Walnut'],
+    latinName: 'Oleaceae Fraxinus americana',
+    rootWords: 'olea-āceae fraxinus America-āna',
+    rootTranslation: 'olive-family ash America-of',
+    latinNameTranslation: 'American ash',
+    week: 4,
+  },
+  /*Green Ash*/{
+    commonName: 'Green Ash',
+    acceptableNames: [],
+    similarTrees: ['White Ash','Box Elder','Black Walnut'],
+    latinName: 'Oleaceae Fraxinus pennsylvanica',
+    rootWords: 'olea-āceae fraxinus Pennsylvānica',
+    rootTranslation: 'olive-family ash Pennsylvania-of',
+    latinNameTranslation: 'ash of Pennsylvania',
+    week: 1,
+  },
+  /*Privet*/{
+    commonName: 'Privet',
+    acceptableNames: [],
+    similarTrees: ['Amur Honeysuckle','Japanese Honeysuckle','Autumn-Olive'],
+    latinName: 'Oleaceae Ligustrum spp.',
+    rootWords: 'olea-āceae ligustrum species',
+    rootTranslation: 'olive-family privet species-plural',
+    latinNameTranslation: 'privet species',
+    week: 13,
+  },
+  /*American Sycamore*/{
+    commonName: 'American Sycamore',
+    acceptableNames: [],
+    similarTrees: ['Sweetgum','Sugar Maple','Norway Maple'],
+    latinName: 'Platanaceae Platanus occidentalis',
+    rootWords: 'plátanos-āceae platýs occidentālis',
+    rootTranslation: 'plane tree-family broad western',
+    latinNameTranslation: 'broad-leaved western tree',
+    week: 1,
+  },
+  /*Downy Serviceberry*/{
+    commonName: 'Downy Serviceberry',
+    acceptableNames: [],
+    similarTrees: ['Sweet Cherry','Black Cherry','Common Apple'],
+    latinName: 'Rosaceae Amelanchier arborea',
+    rootWords: 'rosa-āceae amelanchier arboreus',
+    rootTranslation: 'rose-family serviceberry tree-like',
+    latinNameTranslation: 'tree-like serviceberry',
+    week: 10,
+  },
+  /*Hawthorn*/{
+    commonName: 'Hawthorn',
+    acceptableNames: [],
+    similarTrees: ['Common Apple','Callery Pear','Blackhaw'],
+    latinName: 'Rosaceae Crataegus spp.',
+    rootWords: 'rosa-āceae krataígos species',
+    rootTranslation: 'rose-family hawthorn species-plural',
+    latinNameTranslation: 'hawthorn species',
+    week: 5,
+  },
+  /*Common Apple*/{
+    commonName: 'Common Apple',
+    acceptableNames: [],
+    similarTrees: ['Callery Pear','Hawthorn','Downy Serviceberry'],
+    latinName: 'Rosaceae Malus pumila',
+    rootWords: 'rosa-āceae mālus pūmila',
+    rootTranslation: 'rose-family apple dwarf',
+    latinNameTranslation: 'dwarf apple',
+    week: 9,
+  },
+  /*Sweet Cherry*/{
+    commonName: 'Sweet Cherry',
+    acceptableNames: [],
+    similarTrees: ['Black Cherry','Common Apple','Downy Serviceberry'],
+    latinName: 'Rosaceae Prunus avium',
+    rootWords: 'rosa-āceae prūnus avium',
+    rootTranslation: 'rose-family plum of-birds',
+    latinNameTranslation: 'bird plum',
+    week: 2,
+  },
+  /*Black Cherry*/{
+    commonName: 'Black Cherry',
+    acceptableNames: [],
+    similarTrees: ['Sweet Cherry','Black Willow','Common Persimmon'],
+    latinName: 'Rosaceae Prunus serotina',
+    rootWords: 'rosa-āceae prūnus sērōtina',
+    rootTranslation: 'rose-family plum late',
+    latinNameTranslation: 'late-ripening plum',
+    week: 1,
+  },
+  /*Callery Pear*/{
+    commonName: 'Callery Pear',
+    acceptableNames: [],
+    similarTrees: ['Common Apple','Hawthorn','Blackhaw'],
+    latinName: 'Rosaceae Pyrus calleryana',
+    rootWords: 'rosa-āceae pyrus Callery-āna',
+    rootTranslation: 'rose-family pear Callery-of',
+    latinNameTranslation: 'Callery\'s pear',
+    week: 4,
+  },
+  /*Multiflora Rose*/{
+    commonName: 'Multiflora Rose',
+    acceptableNames: [],
+    similarTrees: ['Black Raspberry','Alleghany Blackberry','Black Locust'],
+    latinName: 'Rosaceae Rosa multiflora',
+    rootWords: 'rosa-āceae rosa multus-flōs',
+    rootTranslation: 'rose-family rose many-flower',
+    latinNameTranslation: 'many-flowered rose',
+    week: 13,
+  },
+  /*Alleghany Blackberry*/{
+    commonName: 'Alleghany Blackberry',
+    acceptableNames: [],
+    similarTrees: ['Black Raspberry','Multiflora Rose','Common Greenbrier'],
+    latinName: 'Rosaceae Rubus allegheniensis',
+    rootWords: 'rosa-āceae rubus Allegheny-ēnsis',
+    rootTranslation: 'rose-family bramble Allegheny-from',
+    latinNameTranslation: 'bramble from the Alleghenies',
+    week: 10,
+  },
+  /*Black Raspberry*/{
+    commonName: 'Black Raspberry',
+    acceptableNames: [],
+    similarTrees: ['Alleghany Blackberry','Multiflora Rose','Virginia Creeper'],
+    latinName: 'Rosaceae Rubus occidentalis',
+    rootWords: 'rosa-āceae rubus occidentālis',
+    rootTranslation: 'rose-family bramble western',
+    latinNameTranslation: 'western bramble',
+    week: 8,
+  },
+  /*Partrige Berry*/{
+    commonName: 'Partrige Berry',
+    acceptableNames: [],
+    similarTrees: ['Teaberry','Trailing Arbutus','Low Bush Blueberry'],
+    latinName: 'Rubiaceae Mitchella repens',
+    rootWords: 'rubia-āceae Mitchell-a rēpēns',
+    rootTranslation: 'madder-family Mitchell-plant creeping',
+    latinNameTranslation: 'Mitchell\'s creeping plant',
+    week: 12,
+  },
+  /*Bigtooth Aspen*/{
+    commonName: 'Bigtooth Aspen',
+    acceptableNames: [],
+    similarTrees: ['Gray Birch','Paper Birch','Littleleaf Linden'],
+    latinName: 'Salicaceae Populus grandidentata',
+    rootWords: 'salix-āceae populus grandis-dēns',
+    rootTranslation: 'willow-family poplar large-toothed',
+    latinNameTranslation: 'large-toothed poplar',
+    week: 2,
+  },
+  /*Weeping Willow*/{
+    commonName: 'Weeping Willow',
+    acceptableNames: [],
+    similarTrees: ['Black Willow','Willow Oak','Shingle Oak'],
+    latinName: 'Salicaceae Salix babylonica',
+    rootWords: 'salix-āceae salix Babylōn-ica',
+    rootTranslation: 'willow-family willow Babylon-of',
+    latinNameTranslation: 'willow of Babylon',
+    week: 2,
+  },
+  /*Black Willow*/{
+    commonName: 'Black Willow',
+    acceptableNames: [],
+    similarTrees: ['Weeping Willow','Willow Oak','Shingle Oak'],
+    latinName: 'Salicaceae Salix nigra',
+    rootWords: 'salix-āceae salix nigra',
+    rootTranslation: 'willow-family willow black',
+    latinNameTranslation: 'black willow',
+    week: 2,
+  },
+  /*Royal Paulownia*/{
+    commonName: 'Royal Paulownia',
+    acceptableNames: [],
+    similarTrees: ['Northern Catalpa','Eastern Redbud','American Basswood'],
+    latinName: 'Scrophulariaceae Paulownia tomentosa',
+    rootWords: 'scrōfa-ulāriāceae Paulówn-ia tōmentōsa',
+    rootTranslation: 'sow-resembling-family Pavlovna-plant hairy',
+    latinNameTranslation: 'Pavlovna\'s hairy plant',
+    week: 11,
+  },
+  /*Tree-of-Heaven*/{
+    commonName: 'Tree-of-Heaven',
+    acceptableNames: [],
+    similarTrees: ['Staghorn Sumac','Black Walnut','Honeylocust'],
+    latinName: 'Simaroubaceae Ailanthus altissima',
+    rootWords: 'Simarouba-āceae ailanthus altissimus',
+    rootTranslation: 'Simarouba-family sky-tree tallest',
+    latinNameTranslation: 'tallest tree of heaven',
+    week: 13,
+  },
+  /*Common Greenbrier*/{
+    commonName: 'Common Greenbrier',
+    acceptableNames: [],
+    similarTrees: ['Bittersweet','Eastern Redbud','Poison-Ivy'],
+    latinName: 'Smilaceae Smilax rotundifolia',
+    rootWords: 'smîlax-āceae smîlax rotundus-folium',
+    rootTranslation: 'bindweed-family bindweed round-leaf',
+    latinNameTranslation: 'round-leaved bindweed',
+    week: 12,
+  },
+  /*American Basswood*/{
+    commonName: 'American Basswood',
+    acceptableNames: [],
+    similarTrees: ['Littleleaf Linden','Red Mullberry','Eastern Redbud'],
+    latinName: 'Tiliaceae Tilia americana',
+    rootWords: 'tilia-āceae tilia America-āna',
+    rootTranslation: 'linden-family linden America-of',
+    latinNameTranslation: 'American linden',
+    week: 5,
+  },
+  /*Littleleaf Linden*/{
+    commonName: 'Littleleaf Linden',
+    acceptableNames: [],
+    similarTrees: ['American Basswood','Red Mullberry','Eastern Redbud'],
+    latinName: 'Tiliaceae Tilia cordata',
+    rootWords: 'tilia-āceae tilia cordāta',
+    rootTranslation: 'linden-family linden heart-shaped',
+    latinNameTranslation: 'heart-shaped linden',
+    week: 5,
+  },
+  /*Hackberry*/{
+    commonName: 'Hackberry',
+    acceptableNames: [],
+    similarTrees: ['American Elm','Slippery Elm','Chinese Elm'],
+    latinName: 'Ulmaceae Celtis occidentalis',
+    rootWords: 'ulmus-āceae keltis occidentālis',
+    rootTranslation: 'elm-family lotus-tree western',
+    latinNameTranslation: 'western lotus-tree',
+    week: 6,
+  },
+  /*American Elm*/{
+    commonName: 'American Elm',
+    acceptableNames: [],
+    similarTrees: ['Slippery Elm','Siberian Elm','Hackberry'],
+    latinName: 'Ulmaceae Ulmus americana',
+    rootWords: 'ulmus-āceae ulmus America-āna',
+    rootTranslation: 'elm-family elm America-of',
+    latinNameTranslation: 'American elm',
+    week: 6,
+  },
+  /*Chinese Elm*/{
+    commonName: 'Chinese Elm',
+    acceptableNames: [],
+    similarTrees: ['Siberian Elm','American Elm','Japanese Zelkova'],
+    latinName: 'Ulmaceae Ulmus parvifolia',
+    rootWords: 'ulmus-āceae ulmus parvus-folium',
+    rootTranslation: 'elm-family elm small-leaf',
+    latinNameTranslation: 'small-leaved elm',
+    week: 6,
+  },
+  /*Siberian Elm*/{
+    commonName: 'Siberian Elm',
+    acceptableNames: [],
+    similarTrees: ['Chinese Elm','American Elm','Japanese Zelkova'],
+    latinName: 'Ulmaceae Ulmus pumila',
+    rootWords: 'ulmus-āceae ulmus pūmila',
+    rootTranslation: 'elm-family elm dwarf',
+    latinNameTranslation: 'dwarf elm',
+    week: 11,
+  },
+  /*Slippery Elm*/{
+    commonName: 'Slippery Elm',
+    acceptableNames: [],
+    similarTrees: ['American Elm','Hackberry','Siberian Elm'],
+    latinName: 'Ulmaceae Ulmus rubra',
+    rootWords: 'ulmus-āceae ulmus rubra',
+    rootTranslation: 'elm-family elm red',
+    latinNameTranslation: 'red elm',
+    week: 6,
+  },
+  /*Japanese Zelkova*/{
+    commonName: 'Japanese Zelkova',
+    acceptableNames: [],
+    similarTrees: ['Chinese Elm','Siberian Elm','American Elm'],
+    latinName: 'Ulmaceae Zelkova serrata',
+    rootWords: 'ulmus-āceae dzelkva serrāta',
+    rootTranslation: 'elm-family stone-pillar saw-toothed',
+    latinNameTranslation: 'saw-toothed stone-pillar tree',
+    week: 6,
+  },
+  /*Virginia Creeper*/{
+    commonName: 'Virginia Creeper',
+    acceptableNames: [],
+    similarTrees: ['Poison-Ivy','Grape','Yellow Buckeye'],
+    latinName: 'Vitaceae Parthenocissus quinquefolia',
+    rootWords: 'vītis-āceae parthénos-kissós quīnque-folium',
+    rootTranslation: 'vine-family virgin-ivy five-leaf',
+    latinNameTranslation: 'five-leaved virgin ivy',
+    week: 12,
+  },
+  /*Grape*/{
+    commonName: 'Grape',
+    acceptableNames: [],
+    similarTrees: ['Virginia Creeper','Common Greenbrier','Sugar Maple'],
+    latinName: 'Vitaceae Vitis spp.',
+    rootWords: 'vītis-āceae vītis species',
+    rootTranslation: 'vine-family vine species-plural',
+    latinNameTranslation: 'vine species',
+    week: 13,
+  },
 ];
+
+const weekGroups = Array.from({length: 13}, (_, i) => `Week ${i + 1}`);
+const familyGroups = [...new Set(quizData.map(t => t.latinName.split(' ')[0]))].sort();
+
+// 'week' or 'family'; survives setupQuiz() re-running
+let groupMode = 'week';
+
+// remembers which groups are collapsed, so it survives setupQuiz() re-running
+let collapsedGroups = {};
+
+function getGroup(tree) {
+  if (groupMode === 'family') return tree.latinName.split(' ')[0];
+  return `Week ${tree.week}`;
+}
+
+
+
 const quizResetData = structuredClone(quizData);
+
+const treeByName = {};
+quizResetData.forEach(s => {
+  treeByName[normalize(s.commonName)] = s;
+});
+
+function getCloseAnswers(tree) {
+  const close = [];
+  tree.similarTrees.forEach(name => {
+    close.push(normalize(name));                       // 'Northern Cottonmouth'
+    const match = treeByName[normalize(name)];
+    if (match) {
+      (match.acceptableNames ?? []).forEach(alt => {   // 'Cottonmouth', 'Water Moccasin'
+        close.push(normalize(alt));
+      });
+    }
+  });
+  return close;
+}
+
 
 const quizContainer = document.getElementById('quiz');
 const resultContainer = document.getElementById('result');
@@ -202,14 +1137,14 @@ const retryButton = document.getElementById('retry');
 const showAnswerButton = document.getElementById('showAnswer');
 const correctOrNot = document.getElementById('correct');
 const nextButton = document.getElementById('next');
-const latinName = document.getElementById('latinName');
-const treeID = document.getElementById('treeID');
-const spacer = document.getElementById('spacer');
-const spacer2 = document.getElementById('spacer2');
-const imageContainer = document.getElementById('leafImage');
+const latinNameInput = document.getElementById('latinName');
+const treeIDInput = document.getElementById('speciesID');
+const imageContainer = document.getElementById('speciesImage');
 const startButton = document.getElementById('start');
 const deselectButton = document.getElementById('deselectAll');
 const selectButton = document.getElementById('selectAll');
+const returnToHomeButton = document.getElementById('backout');
+
 const checkboxStyleChanger = document.querySelector('.checkbox');
 
 
@@ -228,8 +1163,59 @@ let checkedTrees = Array(quizResetData.length).fill(true);
 let skipped = '<span class="skipped">skipped</span>';
 let quizSetup = [];
 let wasSkipped = false;
+let imageID = '';
+let idName = '';
+let idNum = 0;
 
 
+
+
+function normalize(str) {
+  return str.toLowerCase().replaceAll(/[^a-z]/g, '');   // keeps letters only
+}
+
+function compareLatin(input, correct) {
+  const given = input.trim().split(/\s+/).map(normalize).filter(Boolean);
+  const answer = correct.trim().split(/\s+/).map(normalize);
+
+  let matches = 0;
+  answer.forEach(word => {
+    if (given.includes(word)) matches++;
+  });
+
+  return { matches, total: answer.length };
+}
+
+// which image numbers (1-3) actually exist for each tree; filled in by checkImages()
+let availableImages = {};
+
+function imagePath(tree, num) {
+  const family = tree.latinName.split(' ')[0];
+  const name = tree.commonName.replaceAll(" ", "");
+  return `Images/${family}/${name}/${name}${num}.png`;
+}
+
+function checkImages() {
+  const checks = [];
+  quizResetData.forEach(tree => {
+    availableImages[tree.commonName] = [];
+    [1, 2, 3].forEach(num => {
+      checks.push(new Promise(resolve => {
+        const img = new Image();
+        img.onload = () => { availableImages[tree.commonName].push(num); resolve(); };
+        img.onerror = () => resolve();
+        img.src = imagePath(tree, num);
+      }));
+    });
+  });
+  return Promise.all(checks).then(() => {
+    Object.values(availableImages).forEach(list => list.sort());
+  });
+}
+
+function hasImages(tree) {
+  return (availableImages[tree.commonName] ?? []).length > 0;
+}
 
 function setupQuiz() {
   deselectButton.style.display = 'inline-block';
@@ -238,7 +1224,6 @@ function setupQuiz() {
 
   quizContainer.innerHTML = '';
 
-  
   quizData = structuredClone(quizResetData);
   const optionsElement = document.createElement('div');
   const title = document.createElement('div');
@@ -246,46 +1231,89 @@ function setupQuiz() {
   title.className = 'question';
   quizContainer.appendChild(title);
 
+  //button to swap between organizing by week and by family
+  const modeButton = document.createElement('button');
+  modeButton.className = 'button grey';
+  modeButton.textContent = groupMode === 'week' ? 'Organized by Week - Switch to Family' : 'Organized by Family - Switch to Week';
+  modeButton.addEventListener('click', () => {
+    groupMode = groupMode === 'week' ? 'family' : 'week';
+    setupQuiz();
+  });
+  quizContainer.appendChild(modeButton);
+  quizContainer.appendChild(document.createElement('br'));
+  quizContainer.appendChild(document.createElement('br'));
+
   optionsElement.className = 'options';
 
+  //set up one collapsible section per group
+  const groups = {};
+  (groupMode === 'family' ? familyGroups : weekGroups).concat('Other').forEach(name => {
+    groups[name] = createGroupSection(name, optionsElement);
+  });
+
   //set up checkboxes
-  for (let i = 0; i < quizData.length; i++) {
+  quizData.forEach((tree, i) => {
+    if (!hasImages(tree)) return;   // no images -> not shown (empty weeks hide themselves)
+
     const option = document.createElement('label');
 
-    let similarTreeList = ``;
+    let similarTreesList = ``;
 
-    if (quizData[i].similarTrees.length == 0) {
-      similarTreeList += `None`;
-    
-    } else if (quizData[i].similarTrees.length == 1) {
-      similarTreeList += `${quizData[i].similarTrees[0]}`;
-    
-    } else if (quizData[i].similarTrees.length == 2){
-      similarTreeList += `${quizData[i].similarTrees[0]} and ${quizData[i].similarTrees[1]}`;
-    }else {
-      for (let n = 0; n < quizData[i].similarTrees.length - 1; n++) {
-        similarTreeList += `${quizData[i].similarTrees[n]}, `;
+    if (tree.similarTrees.length == 0) {
+      similarTreesList += `None`;
+    } else if (tree.similarTrees.length == 1) {
+      similarTreesList += `${tree.similarTrees[0]}`;
+    } else if (tree.similarTrees.length == 2) {
+      similarTreesList += `${tree.similarTrees[0]} and ${tree.similarTrees[1]}`;
+    } else {
+      for (let n = 0; n < tree.similarTrees.length - 1; n++) {
+        similarTreesList += `${tree.similarTrees[n]}, `;
       }
-      similarTreeList += `and ${quizData[i].similarTrees[quizData[i].similarTrees.length - 1]}`;
+      similarTreesList += `and ${tree.similarTrees[tree.similarTrees.length - 1]}`;
     }
 
-    let commonName = ` ${quizData[i].commonName} <dfn data-title='Similar to: ${similarTreeList}'><img id='?Icon' src='QuestionMarkIcon.png' alt='' class='smallestImage'></dfn>  <span class = 'smallText'>-</span>  `;
+    
 
-    const link = quizData[i].image;
-    const trim = link.slice(0, -1);
+
+    let acceptableNamesList = ``;
+
+    if (tree.acceptableNames.length == 0) {
+      acceptableNamesList += `None`;
+    } else if (tree.acceptableNames.length == 1) {
+      acceptableNamesList += `${tree.acceptableNames[0]}`;
+    } else if (tree.acceptableNames.length == 2) {
+      acceptableNamesList += `${tree.acceptableNames[0]} and ${tree.acceptableNames[1]}`;
+    } else {
+      for (let n = 0; n < tree.acceptableNames.length - 1; n++) {
+        acceptableNamesList += `${tree.acceptableNames[n]}, `;
+      }
+      acceptableNamesList += `and ${tree.acceptableNames[tree.acceptableNames.length - 1]}`;
+    }
+
+
+    let commonName = ` ${tree.commonName} <dfn data-title='Similar to: ${similarTreesList}'><img id='questionIcon' src='QuestionMarkIcon.png' alt='More information' class='smallestImage'></dfn>  <span class = 'smallText'>-</span>  `;
+
     option.className = 'option';
 
     const checkBox = document.createElement('input');
     checkBox.type = 'checkbox';
     checkBox.name = 'quiz';
     checkBox.className = 'checkbox';
+    checkBox.dataset.index = i;                 // remember which tree this is
     checkBox.checked = checkedTrees[i];
 
-    for (let n = 1; n < quizData[i].imageCount + 1; n++) {
-      commonName += `<img id='leafImage' src='Leaves/UsedLeaves/${trim}${n}.png' alt=' ' class='smallerImage'>`;
+    const group = groups[getGroup(tree)];
+    checkBox.addEventListener('change', () => {
+      checkedTrees[i] = checkBox.checked;    // keep state when sections re-render
+      group.update();
+    });
+
+    for (const n of availableImages[tree.commonName]) {
+      setImageID(i, false, n);
+      commonName += `<img id='speciesImage' src='${imageID}' alt=' ' class='smallerImage'> `;
     }
 
-    commonName += `<span class = 'smallText'><i> - ${quizData[i].latinName}</i></span>`;
+    commonName += `<span class = 'smallText'><i> - ${tree.latinName} - </i>${tree.latinNameTranslation}</span> <dfn data-title='${tree.rootWords}\n(${tree.rootTranslation})\n'><img id='?Icon' src='QuestionMarkIcon.png' alt='' class='smallestImage'></dfn>`;
 
     const optionText = document.createElement('span');
     optionText.innerHTML = commonName;
@@ -293,11 +1321,108 @@ function setupQuiz() {
     option.appendChild(checkBox);
     option.appendChild(optionText);
 
+    group.body.appendChild(option);
+  });
 
-    optionsElement.appendChild(option);
+  //set initial header checkbox/count for each group, hide empty groups
+  Object.values(groups).forEach(g => g.update());
+
+  if (!quizData.some(hasImages)) {
+    const none = document.createElement('div');
+    none.innerHTML = '<i>No tree images were found.</i>';
+    optionsElement.appendChild(none);
   }
+
   quizContainer.appendChild(optionsElement);
   quizContainer.appendChild(checkBoxWarning);
+}
+
+function whichAreSelected() {
+  const checkboxes = document.getElementsByName('quiz');
+  const selectedByIndex = [];
+  checkboxes.forEach(cb => {
+    selectedByIndex[cb.dataset.index] = cb.checked;
+  });
+  checkedTrees = selectedByIndex;
+
+  //filters out unchecked tree
+  quizData = quizData.filter((tree, i) => selectedByIndex[i]);
+
+  //hides the deselect and start buttons
+  deselectButton.style.display = 'none';
+  selectButton.style.display = 'none';
+  startButton.style.display = 'none';
+
+  //Shuffles questions and starts quiz
+  shuffleQuestions();
+  displayQuestion();
+}
+
+function createGroupSection(name, container) {
+
+  const section = document.createElement('div');
+
+  const header = document.createElement('div');
+  header.className = 'groupHeader';
+
+  const arrow = document.createElement('span');
+  arrow.className = 'groupArrow';
+
+  const groupBox = document.createElement('input');
+  groupBox.type = 'checkbox';
+  groupBox.className = 'checkbox orange bigCheckbox';
+
+  const label = document.createElement('span');
+  label.className = 'groupLabel';
+
+  const count = document.createElement('span');
+  count.className = 'groupCount';
+
+  const body = document.createElement('div');
+  body.className = 'groupBody';
+
+  header.appendChild(arrow);
+  header.appendChild(groupBox);
+  header.appendChild(label);
+  header.appendChild(count);
+  section.appendChild(header);
+  section.appendChild(body);
+  container.appendChild(section);
+
+  function applyCollapsed() {
+    const collapsed = collapsedGroups[name] ?? true;   // groups start collapsed
+    body.style.display = collapsed ? 'none' : 'block';
+    arrow.classList.toggle('open', !collapsed);
+  }
+
+  // click the header (anywhere except its checkbox) to collapse/expand
+  header.addEventListener('click', () => {
+    collapsedGroups[name] = !(collapsedGroups[name] ?? true);
+    applyCollapsed();
+  });
+
+  // header checkbox toggles every tree in the group
+  groupBox.addEventListener('click', (e) => e.stopPropagation());
+  groupBox.addEventListener('change', () => {
+    body.querySelectorAll('input[name="quiz"]').forEach(cb => {
+      cb.checked = groupBox.checked;
+      checkedTrees[cb.dataset.index] = groupBox.checked;
+    });
+    update();
+  });
+
+  function update() {
+    const boxes = body.querySelectorAll('input[name="quiz"]');
+    const checked = [...boxes].filter(cb => cb.checked).length;
+    label.textContent = ` ${name} `;
+    count.textContent = `(${checked}/${boxes.length})`;
+    groupBox.checked = boxes.length > 0 && checked === boxes.length;
+    groupBox.indeterminate = checked > 0 && checked < boxes.length;
+    section.style.display = boxes.length === 0 ? 'none' : 'block';
+  }
+
+  applyCollapsed();
+  return { body, update };
 }
 
 function deselectAll() {
@@ -310,31 +1435,6 @@ function selectAll() {
   setupQuiz();
 }
 
-function whichAreSelected() {
-  checkedTrees = [];
-  var checkboxes = document.getElementsByName('quiz');
-  const amount = quizData.length;
-  let counter = 0;
-
-  for (let i = 0; i < amount; i++) {
-    checkedTrees.push(checkboxes[i].checked);
-    if (!checkboxes[i].checked) {
-      quizData.splice(counter,1);
-    } else {
-      counter++;
-    }
-  }
-  
-  //hides the deselect and start buttons
-  deselectButton.style.display = 'none';
-  selectButton.style.display = 'none';
-  startButton.style.display = 'none';
-
-  //Shuffles questions and starts quiz
-  shuffleQuestions();
-  displayQuestion();
-}
-
 function shuffleArray(array) {
   for (let i = array.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -345,34 +1445,65 @@ function shuffleArray(array) {
 function shuffleQuestions() {
   shuffleArray(quizData);
   quizSetup = structuredClone(quizData);
-  for (let i = 0; i < quizData.length; i++) {
-    for (let n = 0; n < quizData[i].similarTrees.length; n++) {
-      quizData[i].similarTrees[n] = quizData[i].similarTrees[n].toLowerCase();
-      quizData[i].similarTrees[n] = quizData[i].similarTrees[n].replace(/[!@#.,></?'";:_=+`~1234567890$%^&*()\|-]/g, "");
-      quizData[i].similarTrees[n] = quizData[i].similarTrees[n].replace(" ", "");
-    }
+  
+  quizData.forEach(({ similarTrees }) => {
+    similarTrees.forEach((similarTrees) => {
+      similarTrees = similarTrees.toLowerCase();
+      similarTrees = similarTrees.replaceAll(/[!@#.,></?'";:_=+`~1234567890$%^&*()\|-]/g, "");
+      similarTrees = similarTrees.replaceAll(" ", "").replaceAll("-", "");
+    });
+  });
+}
+
+function setImageID(questionNum, rand, num) {
+  const tree = quizData[questionNum];
+  idName = tree.commonName.replaceAll(" ", "");
+  const familyName = tree.latinName.split(' ')[0];
+
+  if (rand == true){
+    const available = availableImages[tree.commonName] ?? [1, 2, 3];
+    idNum = available[Math.floor(Math.random() * available.length)];
+  } else {
+    idNum = num;
   }
+
+  imageID = `Images/${familyName}/${idName}/${idName}${idNum}.png`;
 }
 
 function displayQuestion() {
+  
+  //checks if at least one checkbox is checked
   if (quizData.length > 0) {
-    checkBoxWarning.innerHTML = '';
-    const questionData = quizData[currentQuestion];
-    quizContainer.innerHTML = '';
     
+    //get randomized image ID
+    setImageID(currentQuestion,true);
+    
+    //clearing whole container and the warning for empty checkboxes
+    checkBoxWarning.innerHTML = '';
+    quizContainer.innerHTML = '';
 
-    document.getElementById("leafImage").src=`Leaves/UsedLeaves/${questionData.image}.png`;
+    const questionData = quizData[currentQuestion];
+    
+    
+    //setting the ID for and unhiding the image container
+    document.getElementById("speciesImage").src = imageID;
     imageContainer.style.display = 'block';
 
+    
+
+    //displaying input box 'treeIDInput' and submit button
+    treeIDInput.style.display = "inline-block";
+    treeIDInput.focus();
+    submitButton.style.display = "block";
+    if (returnToHomeButton) returnToHomeButton.style.display = "flex";
+
+    //prepping and displaying the question element
     const questionElement = document.createElement('div');
     questionElement.className = 'question';
-    questionElement.innerHTML = questionData.question;
-
-    treeID.style.display = "inline-block";
-    spacer2.style.display = "block";
-    submitButton.style.display = "block";
-
+    questionElement.innerHTML = 'What tree does this belong to?';
     quizContainer.appendChild(questionElement);
+
+  //giving warning if no checkboxes were checked
   } else {
     checkBoxWarning.innerHTML = '<i>At Least One Tree is Needed to Start the Quiz!</i>';
     setupQuiz();
@@ -380,56 +1511,65 @@ function displayQuestion() {
 }
 
 function checkFirstAnswer() {
-  let input = document.getElementById("treeID").value;
-  let inputForDisplay = `${input}`;
-  input = input.toLowerCase();
-  input = input.replace(" ", "");
-  input = input.replace(/[!@#.,></?'";:_=+`~1234567890$%^&*()\|-]/g, "");
-  wasSkipped = false;
 
-  const display = document.createElement('div');
-  display.innerHTML = inputForDisplay;
+  //fetching the given answer within the textbox
+  let input = treeIDInput.value;
+
+  //locking a separate variable of exactly the input for display
+  let inputForDisplay = `${input}`;
+  input = normalize(input);
+  
+
+  
+  //checking to see if textbox is empty
+  if (!input) {
+    wasSkipped = true;
+
+    //setting input variables to 'skipped'
+    input = skipped;
+    inputForDisplay = `${skipped}`;
+
+  } else {
+    wasSkipped = false;
+  }
+  
+  //establishing variables for displaying the result of the question
+  const current = quizData[currentQuestion];
+  const acceptedAnswers = [current.commonName, ...(current.acceptableNames ?? [])].map(normalize);
+  const closeAnswers = getCloseAnswers(current);
 
   const isCorrect = document.createElement('div');
   const correction = document.createElement('div');
   correction.className = 'options';
 
-  spacer2.style.display = 'none';
+  const display = document.createElement('div');
+  display.innerHTML = inputForDisplay;
+
   let correctionText = '';
 
-  if (!input) {
-    input = skipped;
-    wasSkipped = true;
-    inputForDisplay = `${input}`;
-    display.innerHTML = inputForDisplay;
-  }
-
-
-
-
-  
-  let correctAnswer = quizData[currentQuestion].commonName.toLowerCase();
-  correctAnswer = correctAnswer.replace(" ", "");
+  let correctAnswer = quizData[currentQuestion].commonName.toLowerCase().replaceAll(" ", "").replaceAll("-", "");
   
   
-
+  //replacing the interactible text field with locked text
   quizContainer.appendChild(display);
-  submitButton.style.display = 'none';
-  treeID.style.display = 'none';
+  treeIDInput.style.display = 'none';
 
-  if (input == correctAnswer) {
+  submitButton.style.display = 'none';
+  
+
+  if (acceptedAnswers.includes(input)) {
     isCorrect.className = 'rightAnswer';
     isCorrect.innerHTML = 'Correct +1';
     isGivenAnswerCorrect = 2;
     score++;
 
-  } else if (quizData[currentQuestion].similarTrees.includes(input)) {
+  } else if (closeAnswers.includes(input)) {
     isCorrect.className = 'closeAnswer';
     isCorrect.innerHTML = '<b>Close! +0.5</b>';
     isGivenAnswerCorrect = 1;
     score = score+ 0.5;
 
-    correctionText += `Correct answer is <b>${quizData[currentQuestion].commonName}</b>`;
+    correctionText += `Correct answer is <b>${quizData[currentQuestion].commonName}</b><br>`;
 
     incorrectAnswers.push({
       didSkip: wasSkipped,
@@ -437,7 +1577,8 @@ function checkFirstAnswer() {
       isQuestionOne: true,
       questionNumber: currentQuestionDisplay +0.1,
       correctAnswer: quizData[currentQuestion].commonName,
-      image:  ` Leaf ID -    <img id='leafImage' src='Leaves/UsedLeaves/${quizData[currentQuestion].image}.png'' alt='Tree Leaf' class='smallImage'>`,
+      commonNameItem: quizData[currentQuestion].commonName,
+      image:  `<img id='speciesImage' src='${imageID}'' alt='Tree Leaf' class='smallImage'>`,
       incorrectAnswer: inputForDisplay,
       isClose: 'closeAnswer',
     });
@@ -451,7 +1592,8 @@ function checkFirstAnswer() {
       isQuestionOne: true,
       questionNumber: currentQuestionDisplay +0.1,
       correctAnswer: quizData[currentQuestion].commonName,
-      image:  ` Leaf ID -    <img id='leafImage' src='Leaves/UsedLeaves/${quizData[currentQuestion].image}.png'' alt='Tree Leaf' class='smallImage'>`,
+      commonNameItem: quizData[currentQuestion].commonName,
+      image:  `<img id='speciesImage' src='${imageID}'' alt='Tree Leaf' class='smallImage'>`,
       incorrectAnswer: inputForDisplay,
       isClose: 'wrongAnswer',
     });
@@ -462,33 +1604,39 @@ function checkFirstAnswer() {
     isCorrect.innerHTML = 'Incorrect';
     isGivenAnswerCorrect = 0;
 
-    correctionText += `Correct answer is <b>${quizData[currentQuestion].commonName}</b>`;
+    correctionText += `Correct answer is <b>${quizData[currentQuestion].commonName}</b> <dfn data-title='${quizData[currentQuestion].latinName}'><img id='?Icon' src='QuestionMarkIcon.png' alt='' class='smallestImage'></dfn><br>`;
 
 
   }
+  
   if (quizData[currentQuestion].similarTrees.length > 2) {
-    correctionText += '<br><span class="smallText"><i>Similar leaves: </i> <b>';
+    correctionText += '<span class="smallText"><i>Similar leaves: </i> <b>';
+
     for (let i = 0; i < quizSetup[currentQuestion].similarTrees.length - 1; i++) {
       correctionText += `${quizSetup[currentQuestion].similarTrees[i]}, `;
     }
+
     correctionText += `and ${quizSetup[currentQuestion].similarTrees[quizData[currentQuestion].similarTrees.length - 1]}`;
     correctionText += '</b></span>';
 
   } else if (quizData[currentQuestion].similarTrees.length == 2) {
-    correctionText += `<br><span class="smallText"><i>Similar leaves: </i> <b> ${quizSetup[currentQuestion].similarTrees[0]} and ${quizSetup[currentQuestion].similarTrees[1]}</b></span>`;
+    correctionText += `<span class="smallText"><i>Similar leaves: </i> <b> ${quizSetup[currentQuestion].similarTrees[0]} and ${quizSetup[currentQuestion].similarTrees[1]}</b></span>`;
+
   } else if (quizData[currentQuestion].similarTrees.length == 1) {
-    correctionText += `<br><span class="smallText"><i>Similar leaves: </i> <b> ${quizSetup[currentQuestion].similarTrees[0]}</b></span>`;
+    correctionText += `<span class="smallText"><i>Similar leaves: </i> <b> ${quizSetup[currentQuestion].similarTrees[0]}</b></span>`;
+  
+  } else {
+    correctionText +=  `Similar leaves: None`;
+  
   }
-  correction.innerHTML = `${correctionText}`
+  
+  correction.innerHTML = `${correctionText}`;
 
   quizContainer.appendChild(isCorrect);
-  if (isGivenAnswerCorrect < 2) {
-    quizContainer.appendChild(correction);
-  }
+  quizContainer.appendChild(correction);
 
   
 
-  spacer2.style.display = 'none';
   secondQuestion();
 }
 
@@ -499,83 +1647,83 @@ function secondQuestion() {
     secondQuestion.innerHTML = `<br>What is the latin name of <b>${quizData[currentQuestion].commonName}</b>`;
     quizContainer.appendChild(secondQuestion);
     
-    latinName.style.display = "inline-block";
-    spacer.style.display = "block";
+    latinNameInput.style.display = "inline-block";
+    latinNameInput.focus();
     secondSubmitButton.style.display = "block";
 
   } else {
-    nextButton.style.display = 'block';
+    nextButton.style.display = 'inline-block';
+    nextButton.focus();
   }
 }
 
 function checkSecondAnswer() {
-  let input = document.getElementById("latinName").value;
+  const input = latinNameInput.value;
+  const current = quizData[currentQuestion];
+
   const answerForDisplay = document.createElement('div');
   const isCorrect = document.createElement('div');
   const correction = document.createElement('div');
-  wasSkipped = false;
+  correction.className = 'options';
+  correction.innerHTML = `Correct answer is <b>${current.latinName}</b> <dfn data-title='${current.rootWords}\n(${current.rootTranslation})\n'><img id='?Icon' src='QuestionMarkIcon.png' alt='' class='smallestImage'></dfn><br>Translation: <b>${quizData[currentQuestion].latinNameTranslation}</b>`;
 
-  let inputtedAnswer = input.toLowerCase();
-  let trimmedAnswer = inputtedAnswer.trim();
-  let correctAnswer = quizData[currentQuestion].latinName.toLowerCase();
+  wasSkipped = !normalize(input);
+  const inputForDisplay = wasSkipped ? skipped : input;
 
-  if (!trimmedAnswer) {
-    inputtedAnswer = skipped;
-    input = skipped;
-    wasSkipped = true;
-  }
+  // exact match ignores spaces/case, so "campostomaanomalum" still counts
+  const isExact = normalize(input) === normalize(current.latinName);
+  const { matches, total } = compareLatin(input, current.latinName);
+  const isPartial = !isExact && matches > 0;
 
-  answerForDisplay.innerHTML = `${input}`;
+  answerForDisplay.innerHTML = inputForDisplay;
   quizContainer.appendChild(answerForDisplay);
   secondSubmitButton.style.display = 'none';
-  latinName.style.display = 'none';
+  latinNameInput.style.display = 'none';
 
-  if (inputtedAnswer == correctAnswer) {
+  if (isExact) {
     isCorrect.className = 'rightAnswer';
     isCorrect.innerHTML = 'Correct +1';
     isGivenAnswer2Correct = 1;
     score++;
 
   } else {
-    if (isGivenAnswerCorrect == 1){
-      incorrectAnswers.push({
-        didSkip: wasSkipped,
-        textSpacer: '',
-        isQuestionOne: false,
-        incorrectAnswer: inputtedAnswer,
-        questionNumber: currentQuestionDisplay +0.2,
-        correctAnswer: quizData[currentQuestion].latinName,
-        image:  ` Latin name of <b>${quizData[currentQuestion].commonName}</b>`,
-        isClose: 'wrongAnswer',
-      });
+    const label = `<img src='${imageID}' alt='Tree Leaf' class='smallImage'>`;
+
+    incorrectAnswers.push({
+      didSkip: wasSkipped,
+      textSpacer: isGivenAnswerCorrect == 1 ? '' : '<br>',
+      isQuestionOne: false,
+      incorrectAnswer: inputForDisplay,
+      questionNumber: currentQuestionDisplay + 0.2,
+      correctAnswer: current.latinName,
+      commonNameItem: current.commonName,
+      image: label,
+      isClose: isPartial ? 'closeAnswer' : 'wrongAnswer',
+    });
+
+    if (isPartial) {
+      isCorrect.className = 'closeAnswer';
+      if (matches == 1) {
+        isCorrect.innerHTML = `<b>Close! +0.33</b> (${matches}/${total} words correct)`;
+        score += 0.33;
+      } else{
+        isCorrect.innerHTML = `<b>Close! +0.66</b> (${matches}/${total} words correct)`;
+        score += 0.66;
+      }
     } else {
-      incorrectAnswers.push({
-        didSkip: wasSkipped,
-        textSpacer: '<br>',
-        isQuestionOne: false,
-        incorrectAnswer: inputtedAnswer,
-        questionNumber: currentQuestionDisplay +0.2,
-        correctAnswer: quizData[currentQuestion].latinName,
-        image:  ` Latin name of <b>${quizData[currentQuestion].commonName}</b>    <img id='leafImage' src='Leaves/UsedLeaves/${quizData[currentQuestion].image}.png'' alt='Tree Leaf' class='smallImage'>`,
-        isClose: 'wrongAnswer',
-      });
+      isCorrect.className = 'wrongAnswer';
+      isCorrect.innerHTML = 'Incorrect';
     }
-    isCorrect.className = 'wrongAnswer';
-    isCorrect.innerHTML = 'Incorrect';
     isGivenAnswer2Correct = 0;
-
-    correction.className = 'options';
-    correction.innerHTML = `Correct answer is <b>${quizData[currentQuestion].latinName}</b>`;
-
   }
 
   quizContainer.appendChild(isCorrect);
-  if (isGivenAnswer2Correct == 0) {
+  if (!isExact) {
     quizContainer.appendChild(correction);
   }
   submitButton.style.display = 'none';
-  spacer.style.display = 'none';
-  nextButton.style.display = 'inline-block';  
+  nextButton.style.display = 'inline-block';
+  nextButton.focus();
 }
 
 function nextQuestion() {
@@ -585,9 +1733,8 @@ function nextQuestion() {
   nextButton.style.display = 'none';
   submitButton.style.display = 'inline-block';
   secondSubmitButton.style.display = 'none';
-  spacer.style.display = 'none';
 
-  document.getElementById('treeID').value = '';
+  document.getElementById('speciesID').value = '';
   document.getElementById('latinName').value = '';
 
   /*const selectedOption = document.querySelector('input[name="quiz"]:checked');
@@ -596,7 +1743,6 @@ function nextQuestion() {
       displayQuestion();
     } else {
       imageContainer.style.display = 'none';
-      spacer.style.display = 'block';
       displayResult();
     }
 }
@@ -606,6 +1752,8 @@ function displayResult() {
   submitButton.style.display = 'none';
   retryButton.style.display = 'inline-block';
   showAnswerButton.style.display = 'block';
+  score = Math.round(score * 100) / 100;
+
   const potentialScore = quizData.length * 2;
   const percentage = Math.round((score/potentialScore) *100);
 
@@ -620,10 +1768,21 @@ function retryQuiz() {
   currentQuestion = 0;
   score = 0;
   incorrectAnswers = [];
+
+  document.getElementById('speciesID').value = '';
+  document.getElementById('latinName').value = '';
+
+
   quizContainer.style.display = 'block';
   submitButton.style.display = 'none';
+  secondSubmitButton.style.display = 'none';
   retryButton.style.display = 'none';
   showAnswerButton.style.display = 'none';
+  if (returnToHomeButton) returnToHomeButton.style.display = 'none';
+  latinNameInput.style.display = 'none';
+  treeIDInput.style.display = 'none';
+  imageContainer.style.display = 'none';
+  nextButton.style.display = 'none';
   resultContainer.innerHTML = '';
   startButton.style.display = 'block';
   setupQuiz();
@@ -637,39 +1796,84 @@ function showAnswer() {
   const potentialScore = quizData.length * 2;
   const percentage = Math.round((score/potentialScore) *100);
 
-  let incorrectAnswersHtml = '';
-
-  if (incorrectAnswers.length>0){
-    for (let i = 0; i < incorrectAnswers.length; i++) {
-      incorrectAnswersHtml += `
-        <p>
-          ${incorrectAnswers[i].textSpacer}
-          <span class="${incorrectAnswers[i].isClose}"><strong>Question ${incorrectAnswers[i].questionNumber}:</strong></span><i>${incorrectAnswers[i].image}</i> <br>
-          Your Answer: ${incorrectAnswers[i].didSkip ? `${incorrectAnswers[i].incorrectAnswer}` : `<b>${incorrectAnswers[i].incorrectAnswer}</b>`}<br>
-          Correct Answer: <b>${incorrectAnswers[i].correctAnswer}</b>
-        </p>
-      `;
-    }
-  } else {
-    incorrectAnswersHtml += `<span class="rightAnswer">None!</span>`;
-  }
-
   resultContainer.innerHTML = `
     <p><b>${percentage}%</b></p>
     <p>You scored ${score} out of ${potentialScore}!</p>
     <p>Incorrect Answers:</p>
-    ${incorrectAnswersHtml}
   `;
+
+  if (incorrectAnswers.length > 0) {
+    incorrectAnswers.forEach(item => {
+      resultContainer.appendChild(createReviewItem(item));
+    });
+  } else {
+    resultContainer.insertAdjacentHTML('beforeend', `<span class="rightAnswer">None!</span>`);
+  }
+}
+
+function createReviewItem(item) {
+  const section = document.createElement('div');
+
+  const header = document.createElement('div');
+  header.className = 'groupHeader';
+
+  const arrow = document.createElement('span');
+  arrow.className = 'groupArrow';
+
+  const title = document.createElement('span');
+  let label = item.isQuestionOne ? `Leaf ID` : `Latin name`;
+  label += ` - <i>${item.commonNameItem}<i>`;
+  title.innerHTML = ` <span class="${item.isClose}"><strong>Question ${item.questionNumber}:</strong></span> ${label}`;
+
+  const body = document.createElement('div');
+  body.className = 'groupBody';
+  body.style.display = 'none';                       // starts collapsed
+  body.innerHTML = `
+    <i>${item.image}</i><br>
+    ${item.didSkip ? `${item.incorrectAnswer}` : `<b>Your Answer: ${item.incorrectAnswer}</b>`}<br>
+    Correct Answer: <b>${item.correctAnswer}<br></b>
+  `;
+
+  header.addEventListener('click', () => {
+    const opening = body.style.display === 'none';
+    body.style.display = opening ? 'block' : 'none';
+    arrow.classList.toggle('open', opening);
+  });
+
+  header.appendChild(arrow);
+  header.appendChild(title);
+  section.appendChild(header);
+  section.appendChild(body);
+  return section;
 }
 
 submitButton.addEventListener('click', checkFirstAnswer);
 secondSubmitButton.addEventListener('click', checkSecondAnswer);
-retryButton.addEventListener('click', retryQuiz);
+retryButton.addEventListener('click', fullRetry);
 showAnswerButton.addEventListener('click', showAnswer);
 nextButton.addEventListener('click',nextQuestion);
 startButton.addEventListener('click',whichAreSelected);
 deselectButton.addEventListener('click',deselectAll);
 selectButton.addEventListener('click',selectAll);
+returnToHomeButton?.addEventListener('click',retryQuiz);
 
+function fullRetry() {
+  retryQuiz();
+  whichAreSelected();
+}
 
-setupQuiz();
+treeIDInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    checkFirstAnswer();
+  }
+});
+
+latinNameInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    checkSecondAnswer();
+  }
+});
+
+checkImages().then(setupQuiz);

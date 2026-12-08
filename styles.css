@@ -8,7 +8,7 @@ body {
 }
 
 .container {
-  width: 600px;
+  width: 1100px;
   padding: 45px;
   padding-top: 30px;
   margin-top: 40px;
@@ -29,11 +29,16 @@ h1 {
 h2 {
   display: flex;
   height: 20px;
-  font-size: 7pt;
+  font-size: 13pt;
+  font-style: italic;
+  font-weight: 400;
 }
 
 input[type="checkbox"] {
   /*accent-color: #861F41;*/
+}
+
+hr {
 }
 
 .question {
@@ -81,12 +86,16 @@ input[type="checkbox"] {
 }
 
 .option:hover {
-  transform: scale(1.01);
+  transform: scale(1.0005);
   font-weight: 500;
 }
 
 .option:active {
   transform: scale(1);
+}
+
+.bold {
+  font-weight: bold;
 }
 
 .importantButton {
@@ -104,7 +113,7 @@ input[type="checkbox"] {
   font-size: 20px;
   font-style: bold;
 
-  border-radius: 4px;
+  border-radius: 10px;
   transition: ;
   
   margin-right: 10px;
@@ -117,11 +126,64 @@ input[type="checkbox"] {
   transition: background-color 0.1s ease-in-out, transform 0.08s ease-in-out;
 }
 
+.right{
+  float: right;
+}
+
+.lightGrey{
+  background-color: #adadad;
+  color: #fff;
+}
+
+.grey{
+  background-color: #737373;
+  color: #fff;
+}
+
+.groupHeader {
+  cursor: pointer;
+  user-select: none;
+  font-weight: 500;
+  font-size: 23px;
+  padding: 6px 0;
+  font-family: 'Lucida Console', Monaco;
+  transform-origin: 0 0;
+  transition: transform 0.02s ease-in-out;
+}
+
+.groupHeader:hover {
+  transform: scale(1.01);
+  font-weight: 800;
+}
+
+.groupCount {
+  font-weight: normal;
+  font-size: 12px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.groupArrow {
+  display: inline-block;
+  width: 1.2em;
+}
+
+.groupArrow {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  margin-right: 8px;
+  border-left: 8px solid currentColor;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  transition: transform 0.15s;
+}
+.groupArrow.open {
+  transform: rotate(90deg);
+}
+
 .button {
   display: inline-block;
   padding: 10px 10px;
-  background-color: #737373;
-  color: #fff;
   border: none;
   cursor: pointer;
 
@@ -148,8 +210,21 @@ input[type="checkbox"] {
   transition: transform 0.03s ease-in-out;
 }
 
+.orange {
+  accent-color: #CF4420;
+}
+
+.bigCheckbox {
+  width: 17px;
+  height: 17px;
+}
+
+.bigCheckbox.hover {
+  transform: scale(1.1);
+}
+
 .checkbox:hover {
-  transform: scale(1.15);
+  transform: scale(1.1);
 }
 
 .checkbox:active {
@@ -168,6 +243,7 @@ input[type="checkbox"] {
   transition: transform 0.05s ease-in-out;
   outline-style: auto;
   outline-color: #808080;
+  margin-block-end: 20px;
 }
 
 .input:focus {
@@ -185,7 +261,7 @@ input[type="checkbox"] {
 
 
 .button:hover {
-  background-color: #8c8c8c;
+  filter: brightness(120%);
   transform: scale(1.03);
   font-weight: 500;
 }
@@ -208,19 +284,23 @@ input[type="checkbox"] {
   height: 200px;
   display: block;
   margin: auto;
+  border: solid 3px #000;
+  border-radius: 25px;
 }
 
 .smallImage {
-  height: 50px;
+  height: 80px;
   display: inline-flex;
   vertical-align: middle;
+  border-radius: 5px;
 }
 
 .smallerImage {
-  height: 20px;
+  height: 25px;
   display: inline-flex;
   vertical-align: middle;
   font-size: 7pt;
+  border-radius: 3px;
 }
 
 .smallestImage {
@@ -228,6 +308,7 @@ input[type="checkbox"] {
   display: inline-flex;
   vertical-align: middle;
   font-size: 7pt;
+  border-radius: 2px;
 }
 
 .result {
@@ -251,9 +332,10 @@ dfn {
 }
 
 dfn:hover:after {
+  white-space: pre-wrap;
   content: attr(data-title);
   opacity: 95%;
-  border-radius: 10px;
+  border-radius: 5px;
   font-family: 'Poppins', sans-serif;
   text-wrap: nowrap;
   font-size: 9pt;
