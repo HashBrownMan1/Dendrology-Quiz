@@ -1192,7 +1192,7 @@ let availableImages = {};
 function imagePath(tree, num) {
   const family = tree.latinName.split(' ')[0];
   const name = tree.commonName.replaceAll(" ", "");
-  return `Images/${family}/${name}/${name}${num}.png`;
+  return `LeafImages/${family}/${name}/${name}${num}.png`;
 }
 
 function checkImages() {
@@ -1467,7 +1467,7 @@ function setImageID(questionNum, rand, num) {
     idNum = num;
   }
 
-  imageID = `Images/${familyName}/${idName}/${idName}${idNum}.png`;
+  imageID = `LeafImages/${familyName}/${idName}/${idName}${idNum}.png`;
 }
 
 function displayQuestion() {
